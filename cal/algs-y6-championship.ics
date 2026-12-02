@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX NOW//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:algs-y6-championship@rocketrrrrrr.github.io
+DTSTAMP:20261202T005221Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+SUMMARY:ALGS Year 6 チャンピオンシップ（札幌）
+LOCATION:大和ハウス プレミストドーム（北海道札幌市）
+DESCRIPTION:未発表\nALGS Year 6 の世界大会。日本の札幌で
+ 開催されると ALGS 公式が発表している。\n出典：https:/
+ /algs.ea.com/en/news/year-6-is-here\nAPEX NOW（https://rocketrrrrrr.git
+ hub.io/rocket/）より
+URL:https://algs.ea.com/en/news/year-6-is-here
+END:VEVENT
+END:VCALENDAR
