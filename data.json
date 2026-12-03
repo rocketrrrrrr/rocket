@@ -477,8 +477,8 @@
    "split": 1,
    "seasonEnd": null,
    "latestPatchId": "2026-11-26-crypto-drone-edistrict",
-   "lastChecked": "2026-12-02T09:52:02+09:00",
-   "checkedBy": "定期チェック",
+   "lastChecked": "2026-12-04T08:53:08+09:00",
+   "checkedBy": "毎朝の見回り",
    "id": "state"
   }
  },
@@ -3522,6 +3522,18 @@
    "note": "シーズン31のパッチノートで、ラダー5は12月8日〜12月13日と案内された。開始時刻は未発表。",
    "status": "一部未発表",
    "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/cipher-patch-notes"
+  },
+  {
+   "id": "winter-express-2026",
+   "kind": "ingame",
+   "title": "ウィンターエクスプレス イベント",
+   "start": "2026-12-08",
+   "end": "2027-01-05",
+   "time": "未発表",
+   "place": "ワールズエッジ／アウトランズ（期間限定モード）",
+   "note": "3部隊で列車を奪い合う期間限定モード「ウィンターエクスプレス」が復活。5種類のロードアウトから選んで出撃し、先に3ラウンド取った部隊が勝利。期間中はホリデースキンのストアも登場。",
+   "status": "一部未発表",
+   "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/winter-express-event"
   },
   {
    "id": "algs-y6-championship",
