@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX NOW//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:winter-express-2026@rocketrrrrrr.github.io
+DTSTAMP:20261203T235325Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20270106
+SUMMARY:ウィンターエクスプレス イベント
+LOCATION:ワールズエッジ／アウトランズ（期間限定モー
+ ド）
+DESCRIPTION:未発表\n3部隊で列車を奪い合う期間限定モー
+ ド「ウィンターエクスプレス」が復活。5種類のロー
+ ドアウトから選んで出撃し、先に3ラウンド取った部
+ 隊が勝利。期間中はホリデースキンのストアも登場。
+ \n出典：https://www.ea.com/ja/games/apex-legends/apex-legends/news/wi
+ nter-express-event\nAPEX NOW（https://rocketrrrrrr.github.io/rocket/）
+ より
+URL:https://www.ea.com/ja/games/apex-legends/apex-legends/news/winter-exp
+ ress-event
+END:VEVENT
+END:VCALENDAR
