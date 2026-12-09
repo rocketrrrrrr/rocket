@@ -476,13 +476,28 @@
    "seasonName": "Cipher",
    "split": 1,
    "seasonEnd": null,
-   "latestPatchId": "2026-11-26-crypto-drone-edistrict",
-   "lastChecked": "2026-12-09T09:51:05+09:00",
-   "checkedBy": "定期チェック",
+   "latestPatchId": "2026-12-10-car-nemesis-nerf",
+   "lastChecked": "2026-12-10T08:53:26+09:00",
+   "checkedBy": "毎朝の見回り",
    "id": "state"
   }
  },
  "patches": [
+  {
+   "id": "2026-12-10-car-nemesis-nerf",
+   "date": "2026-12-10",
+   "title": "アップデート（12/09 付）",
+   "kind": "patch",
+   "season": 31,
+   "url": "https://store.steampowered.com/news/app/1172470/view/708916870625886401",
+   "summary": "近距離で強すぎた C.A.R. SMG と、人気の高いネメシスバーストAR を弱体化。C.A.R. はダメージ減少と腰撃ちの拡散増加、ネメシスはマガジン容量の削減と反動の増加。",
+   "highlights": [
+    "C.A.R. SMG：ダメージ 14→13",
+    "C.A.R. SMG：リロード時間がわずかに増加、腰撃ちの拡散（最小・最大・拡散の増え方）が増加、拾ってから撃てるまでの時間が増加（数値は未発表）",
+    "ネメシスバーストAR：水平反動と垂直方向のランダム性が増加（数値は未発表）",
+    "ネメシスバーストAR：マガジン容量 素 20→16／白 24→20／青 28→24／紫・金 32→28／破損 36→32"
+   ]
+  },
   {
    "id": "2026-11-26-crypto-drone-edistrict",
    "date": "2026-11-26",
@@ -857,8 +872,21 @@
    "category": "SMG",
    "pool": "floor",
    "tier": null,
-   "latestDate": null,
-   "history": [],
+   "latestDate": "2026-12-10",
+   "history": [
+    {
+     "date": "2026-12-10",
+     "patchId": "2026-12-10-car-nemesis-nerf",
+     "dir": "nerf",
+     "lines": [
+      "ダメージ 14→13",
+      "リロード時間がわずかに増加（数値は未発表）",
+      "腰撃ちの拡散（最小・最大・拡散の増え方）が増加（数値は未発表）",
+      "拾ってから撃てるまでの時間が増加（数値は未発表）"
+     ],
+     "url": "https://store.steampowered.com/news/app/1172470/view/708916870625886401"
+    }
+   ],
    "ja": "C.A.R.",
    "id": "car"
   },
@@ -1156,8 +1184,18 @@
    "category": "AR",
    "pool": "floor",
    "tier": "A+",
-   "latestDate": "2026-11-02",
+   "latestDate": "2026-12-10",
    "history": [
+    {
+     "date": "2026-12-10",
+     "patchId": "2026-12-10-car-nemesis-nerf",
+     "dir": "nerf",
+     "lines": [
+      "水平反動と垂直方向のランダム性が増加（数値は未発表）",
+      "マガジン容量 素 20→16／白 24→20／青 28→24／紫・金 32→28／破損 36→32"
+     ],
+     "url": "https://store.steampowered.com/news/app/1172470/view/708916870625886401"
+    },
     {
      "date": "2026-11-02",
      "patchId": "2026-11-02-cipher",
