@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX NOW//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:v-saikyo-apex-s7-scrim@rocketrrrrrr.github.io
+DTSTAMP:20261209T005129Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270220
+SUMMARY:V最協 Apex S7 スクリム
+LOCATION:未発表
+DESCRIPTION:未発表\n渋谷ハルさん主催「VTuber最協決定戦 v
+ er.APEX LEGENDS Season7」の練習試合期間。2月20日には前夜
+ 祭が行われる。\n出典：https://kai-you.net/article/97321\nAPEX 
+ NOW（https://rocketrrrrrr.github.io/rocket/）より
+URL:https://kai-you.net/article/97321
+END:VEVENT
+END:VCALENDAR

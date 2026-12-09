@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX NOW//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:v-saikyo-apex-s7@rocketrrrrrr.github.io
+DTSTAMP:20261209T005129Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:V最協 Apex S7 本戦
+LOCATION:本戦当日は英国風パブ「HUB」でパブリックビュ
+ ーイングを実施
+DESCRIPTION:未発表\n渋谷ハルさん主催のVTuber大会。約2年
+ 半ぶりの Apex 開催で、ALGS 決勝と同じマッチポイント
+ 制を採用する。\n出典：https://kai-you.net/article/97321\nAPEX 
+ NOW（https://rocketrrrrrr.github.io/rocket/）より
+URL:https://kai-you.net/article/97321
+END:VEVENT
+END:VCALENDAR
