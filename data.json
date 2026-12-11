@@ -476,13 +476,27 @@
    "seasonName": "Cipher",
    "split": 1,
    "seasonEnd": null,
-   "latestPatchId": "2026-12-10-car-nemesis-nerf",
-   "lastChecked": "2026-12-10T08:53:26+09:00",
+   "latestPatchId": "2026-12-11-crypto-emp-nerf",
+   "lastChecked": "2026-12-12T08:53:08+09:00",
    "checkedBy": "毎朝の見回り",
    "id": "state"
   }
  },
  "patches": [
+  {
+   "id": "2026-12-11-crypto-emp-nerf",
+   "date": "2026-12-11",
+   "title": "アップデート（12/10 付）",
+   "kind": "patch",
+   "season": 31,
+   "url": "https://store.steampowered.com/news/app/1172470/view/737064457493021320",
+   "summary": "クリプトのアルティメット「ドローンEMP」のシールドへのダメージを50に調整。あわせてウィンターエクスプレスとダイヤモンド帯ゴライアスマッチの不具合を修正。",
+   "highlights": [
+    "クリプト：ドローンEMPのシールド満タン時のダメージを50に減少（変更前の値は未記載）",
+    "ウィンターエクスプレス：列車でリスポーン直後の一時的な無敵中に敵を攻撃できた不具合を修正",
+    "ダイヤモンド帯のゴライアスマッチ：サマリーの経験値タブに誤った参加コストが表示される不具合を修正"
+   ]
+  },
   {
    "id": "2026-12-10-car-nemesis-nerf",
    "date": "2026-12-10",
@@ -2162,8 +2176,17 @@
    "en": "Crypto",
    "cls": "recon",
    "tier": "B+",
-   "latestDate": "2026-11-26",
+   "latestDate": "2026-12-11",
    "history": [
+    {
+     "date": "2026-12-11",
+     "patchId": "2026-12-11-crypto-emp-nerf",
+     "dir": "nerf",
+     "lines": [
+      "ドローンEMPのシールド満タン時のダメージを50に減少（変更前の値は未記載）"
+     ],
+     "url": "https://store.steampowered.com/news/app/1172470/view/737064457493021320"
+    },
     {
      "date": "2026-11-26",
      "patchId": "2026-11-26-crypto-drone-edistrict",
