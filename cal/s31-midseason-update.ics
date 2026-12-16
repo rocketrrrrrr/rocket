@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX NOW//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:s31-midseason-update@rocketrrrrrr.github.io
+DTSTAMP:20261216T235318Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:シーズン31 ミッドシーズンアップデート
+LOCATION:ゲーム内
+DESCRIPTION:未発表\nスプリット2とバトルパスは12月15日に
+ 開始済みだが、ミッドシーズンアップデートは年末休
+ 暇のため1月5日に分けて実施。パッチノートは1月4日
+ に公開予定。\n出典：https://store.steampowered.com/news/app/117
+ 2470/view/675140507765047307\nAPEX NOW（https://rocketrrrrrr.github.io/
+ rocket/）より
+URL:https://store.steampowered.com/news/app/1172470/view/6751405077650473
+ 07
+END:VEVENT
+END:VCALENDAR
