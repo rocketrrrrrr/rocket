@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//APEX NOW//JA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:end-of-year-sale-2026@rocketrrrrrr.github.io
+DTSTAMP:20261223T005152Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20270106
+SUMMARY:年末セール（End of Year Sale）
+LOCATION:ゲーム内ストア
+DESCRIPTION:未発表\nApexパック（一部地域を除く）やバン
+ ドルの期間限定割引。ローバ、コンジット、バリステ
+ ィックなどのレジェンダリースキンを含むバンドルが
+ 対象。\n出典：https://store.steampowered.com/news/app/1172470/view
+ /448834719639930894\nAPEX NOW（https://rocketrrrrrr.github.io/rocket/
+ ）より
+URL:https://store.steampowered.com/news/app/1172470/view/4488347196399308
+ 94
+END:VEVENT
+END:VCALENDAR
