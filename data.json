@@ -1,8 +1,8 @@
 {
  "site": {
   "meta": {
-   "updated": "2026-12-15",
-   "source": "Two Average Gamers（2026-09-17） / LFCarry（2026-12-15） / ApexRanked プレデター帯ピック率（2026-12-15）",
+   "updated": "2026-12-22",
+   "source": "Two Average Gamers（2026-09-17） / LFCarry（2026-12-22） / ApexRanked プレデター帯ピック率（2026-12-22）",
    "sourceUrls": [
     "https://www.twoaveragegamers.com/apex-legends-legend-tier-list-season-30/",
     "https://lfcarry.com/guides/apex-legends-tier-list",
@@ -30,8 +30,8 @@
      "names": [
       "revenant",
       "octane",
-      "gibraltar",
-      "alter"
+      "mad-maggie",
+      "gibraltar"
      ]
     }
    ],
@@ -84,111 +84,111 @@
      "id": "pathfinder",
      "tier": "S",
      "trend": "same",
-     "reason": "プレデター帯ピック率 20.8% で1位、LFCarry で S、Two Average Gamers で A+"
+     "reason": "プレデター帯ピック率 21.6% で1位、LFCarry で S、Two Average Gamers で A+"
     },
     {
      "rank": 3,
      "id": "axle",
      "tier": "S",
      "trend": "same",
-     "reason": "プレデター帯ピック率 0.5%（21位）、LFCarry で S、Two Average Gamers で S"
+     "reason": "プレデター帯ピック率 0.2%（23位）、LFCarry で S、Two Average Gamers で S"
     },
     {
      "rank": 4,
      "id": "revenant",
      "tier": "A",
      "trend": "same",
-     "reason": "プレデター帯ピック率 15.5% で3位、LFCarry で A、Two Average Gamers に記載なし"
+     "reason": "プレデター帯ピック率 14.3% で3位、LFCarry で A、Two Average Gamers に記載なし"
     },
     {
      "rank": 5,
      "id": "octane",
      "tier": "A",
-     "trend": "up",
-     "reason": "プレデター帯ピック率 12.6% で4位、LFCarry で A、Two Average Gamers に記載なし"
+     "trend": "same",
+     "reason": "プレデター帯ピック率 12.8% で4位、LFCarry で A、Two Average Gamers に記載なし"
     },
     {
      "rank": 6,
      "id": "seer",
      "tier": "A+",
-     "trend": "down",
-     "reason": "プレデター帯ピック率 1.7%（13位）、LFCarry で A、Two Average Gamers で S"
+     "trend": "same",
+     "reason": "プレデター帯ピック率 1.8%（12位）、LFCarry で A、Two Average Gamers で S"
     },
     {
      "rank": 7,
      "id": "vantage",
      "tier": "A+",
      "trend": "same",
-     "reason": "プレデター帯ピック率 2.3%（10位）、LFCarry で A、Two Average Gamers で A+"
+     "reason": "プレデター帯ピック率 1.8%（11位）、LFCarry で A、Two Average Gamers で A+"
     },
     {
      "rank": 8,
      "id": "conduit",
      "tier": "A+",
      "trend": "same",
-     "reason": "プレデター帯ピック率 1.2%（15位）、LFCarry で A、Two Average Gamers で A+"
+     "reason": "プレデター帯ピック率 1.1%（14位）、LFCarry で A、Two Average Gamers で A+"
     },
     {
      "rank": 9,
-     "id": "gibraltar",
+     "id": "mad-maggie",
      "tier": "A",
      "trend": "new",
-     "reason": "プレデター帯ピック率 3.8% で5位、LFCarry で A、Two Average Gamers に記載なし"
+     "reason": "プレデター帯ピック率 4.7% で5位、LFCarry で A、Two Average Gamers に記載なし"
     },
     {
      "rank": 10,
-     "id": "alter",
+     "id": "gibraltar",
      "tier": "A",
-     "trend": "same",
-     "reason": "プレデター帯ピック率 3.2% で6位、LFCarry で A、Two Average Gamers に記載なし"
+     "trend": "down",
+     "reason": "プレデター帯ピック率 4.0% で6位、LFCarry で A、Two Average Gamers に記載なし"
     }
    ],
-   "rankingBasis": "ティアリスト2件（9/17・12/15）の評価とプレデター帯ピック率（12/15時点）を合算",
+   "rankingBasis": "ティアリスト2件（9/17・12/22）の評価とプレデター帯ピック率（12/22時点）を合算",
    "notes": [
     "ローバ はプレデター帯でピック率19.8%（2位）。ルートが減った今シーズンは物資を確保できる価値が高い",
-    "アクセル は LFCarry・Two Average Gamers ともに S だが、プレデター帯ピック率は 0.5%（21位）にとどまる",
-    "パスファインダー は LFCarry で S 評価。プレデター帯ピック率 20.8% で1位、ゴールド〜ダイヤ帯でも1位",
+    "アクセル は LFCarry・Two Average Gamers ともに S だが、プレデター帯ピック率は 0.2%（23位）にとどまる",
+    "パスファインダー は LFCarry で S 評価。プレデター帯ピック率 21.6% で1位、ゴールド〜ダイヤ帯でも1位",
     "シア は LFCarry で A、Two Average Gamers で S。戦術でシールド・壁・蘇生などの発動を止められる点が評価されている",
     "遠距離武器（30-30リピーター / チャージライフル / トリプルテイク）が強い環境。破損アタッチメントで構成の選び方が変わった"
    ],
    "id": "meta",
-   "compsScope": "プレデター帯の集計（シーズン30 スプリット2の最終データ）。マスター帯だけの集計は未確認です",
-   "compsUpdated": "2026-11-03",
+   "compsScope": "プレデター帯の集計（シーズン31 スプリット2、12/21〜12/22 の約22時間）。観測数が20件と少なめです。マスター帯だけの集計は未確認です",
+   "compsUpdated": "2026-12-22",
    "comps": [
+    {
+     "legends": [
+      "mad-maggie",
+      "pathfinder",
+      "revenant"
+     ],
+     "tag": "最多（同数）",
+     "stat": "5回観測・平均RP +171.3（1試合、サンプル少）",
+     "note": "マッドマギー・パスファインダー・レヴナントの組み合わせ"
+    },
     {
      "legends": [
       "loba",
       "pathfinder",
       "revenant"
      ],
-     "tag": "最多",
-     "stat": "31回観測・平均RP +182.9（3試合、サンプル少）",
+     "tag": "最多（同数）",
+     "stat": "5回観測・平均RP +171.3（1試合、サンプル少）",
      "note": "ローバ・パスファインダー・レヴナントの組み合わせ"
     },
     {
      "legends": [
       "loba",
-      "octane",
-      "pathfinder"
+      "mad-maggie",
+      "octane"
      ],
      "tag": "",
-     "stat": "17回観測・平均RP 未確認（3人ともRPを確認できた試合なし）",
-     "note": "ローバ・オクタン・パスファインダーの組み合わせ"
-    },
-    {
-     "legends": [
-      "loba",
-      "pathfinder",
-      "valkyrie"
-     ],
-     "tag": "",
-     "stat": "10回観測・平均RP +146.5（5試合）",
-     "note": "ローバ・パスファインダー・ヴァルキリーの組み合わせ"
+     "stat": "3回観測・平均RP -104.0（1試合、サンプル少）",
+     "note": "ローバ・マッドマギー・オクタンの組み合わせ"
     }
    ],
    "compsSources": [
     {
-     "name": "ApexRanked（プレデター822人の集計）",
+     "name": "ApexRanked（プレデター1,116人の集計）",
      "url": "https://apexranked.com/meta"
     },
     {
@@ -200,44 +200,44 @@
     {
      "id": "pred",
      "label": "プレデター",
-     "scope": "プレデター1,424人の集計（ApexRanked の 12/14〜12/15 の約21時間、シーズン31 スプリット1）",
-     "updated": "2026-12-15",
+     "scope": "プレデター1,116人の集計（ApexRanked の 12/21〜12/22 の約24時間、シーズン31 スプリット2）",
+     "updated": "2026-12-22",
      "comps": [
+      {
+       "legends": [
+        "mad-maggie",
+        "pathfinder",
+        "revenant"
+       ],
+       "tag": "最多（同数）",
+       "stat": "5回観測・平均RP +171.3（1試合、サンプル少）",
+       "note": "マッドマギー・パスファインダー・レヴナントの組み合わせ"
+      },
       {
        "legends": [
         "loba",
         "pathfinder",
         "revenant"
        ],
-       "tag": "最多",
-       "stat": "31回観測・平均RP +182.9（3試合、サンプル少）",
+       "tag": "最多（同数）",
+       "stat": "5回観測・平均RP +171.3（1試合、サンプル少）",
        "note": "ローバ・パスファインダー・レヴナントの組み合わせ"
       },
       {
        "legends": [
         "loba",
-        "octane",
-        "pathfinder"
+        "mad-maggie",
+        "octane"
        ],
        "tag": "",
-       "stat": "17回観測・平均RP 未確認（3人ともRPを確認できた試合なし）",
-       "note": "ローバ・オクタン・パスファインダーの組み合わせ"
-      },
-      {
-       "legends": [
-        "loba",
-        "pathfinder",
-        "valkyrie"
-       ],
-       "tag": "",
-       "stat": "10回観測・平均RP +146.5（5試合）",
-       "note": "ローバ・パスファインダー・ヴァルキリーの組み合わせ"
+       "stat": "3回観測・平均RP -104.0（1試合、サンプル少）",
+       "note": "ローバ・マッドマギー・オクタンの組み合わせ"
       }
      ],
      "picks": [
       {
        "id": "pathfinder",
-       "rate": 20.8
+       "rate": 21.6
       },
       {
        "id": "loba",
@@ -245,15 +245,15 @@
       },
       {
        "id": "revenant",
-       "rate": 15.5
+       "rate": 14.3
       },
       {
        "id": "octane",
-       "rate": 12.6
+       "rate": 12.8
       },
       {
-       "id": "gibraltar",
-       "rate": 3.8
+       "id": "mad-maggie",
+       "rate": 4.7
       }
      ],
      "sources": [
@@ -271,40 +271,40 @@
      "id": "masterpred",
      "label": "マスター＋プレデター",
      "scope": "マスターとプレデターの合算。マスターだけの集計は公開されていません。サンプルが少なめです",
-     "updated": "2026-12-16",
+     "updated": "2026-12-23",
      "comps": [],
      "picks": [
       {
        "id": "pathfinder",
-       "rate": 19.8
+       "rate": 19.6
       },
       {
        "id": "loba",
-       "rate": 14.4
+       "rate": 16.9
       },
       {
        "id": "revenant",
-       "rate": 10.7
+       "rate": 12.5
       },
       {
        "id": "octane",
-       "rate": 10.1
+       "rate": 11.2
       },
       {
        "id": "mad-maggie",
-       "rate": 7.4
+       "rate": 6.3
+      },
+      {
+       "id": "horizon",
+       "rate": 3.9
       },
       {
        "id": "bangalore",
-       "rate": 4.7
+       "rate": 3.7
       },
       {
        "id": "alter",
-       "rate": 4.0
-      },
-      {
-       "id": "wraith",
-       "rate": 3.2
+       "rate": 3.4
       }
      ],
      "sources": [
@@ -318,40 +318,40 @@
      "id": "diamond",
      "label": "ダイヤ",
      "scope": "ダイヤ帯の集計",
-     "updated": "2026-12-16",
+     "updated": "2026-12-23",
      "comps": [],
      "picks": [
       {
        "id": "pathfinder",
-       "rate": 16.8
-      },
-      {
-       "id": "mad-maggie",
-       "rate": 9.1
+       "rate": 19.1
       },
       {
        "id": "loba",
-       "rate": 8.5
+       "rate": 12.0
       },
       {
-       "id": "octane",
-       "rate": 7.2
+       "id": "mad-maggie",
+       "rate": 9.4
       },
       {
        "id": "revenant",
-       "rate": 6.5
+       "rate": 8.6
+      },
+      {
+       "id": "octane",
+       "rate": 7.9
       },
       {
        "id": "bangalore",
-       "rate": 6.1
-      },
-      {
-       "id": "wraith",
-       "rate": 4.3
+       "rate": 5.3
       },
       {
        "id": "alter",
-       "rate": 4.0
+       "rate": 3.9
+      },
+      {
+       "id": "wraith",
+       "rate": 3.5
       }
      ],
      "sources": [
@@ -365,40 +365,40 @@
      "id": "platinum",
      "label": "プラチナ",
      "scope": "プラチナ帯の集計",
-     "updated": "2026-12-16",
+     "updated": "2026-12-23",
      "comps": [],
      "picks": [
       {
        "id": "pathfinder",
-       "rate": 14.0
+       "rate": 15.3
       },
       {
        "id": "mad-maggie",
-       "rate": 8.1
+       "rate": 9.3
       },
       {
        "id": "octane",
-       "rate": 7.7
+       "rate": 7.6
       },
       {
        "id": "loba",
-       "rate": 5.8
+       "rate": 6.8
       },
       {
        "id": "bangalore",
-       "rate": 5.4
+       "rate": 5.3
       },
       {
        "id": "revenant",
-       "rate": 4.9
-      },
-      {
-       "id": "lifeline",
-       "rate": 4.7
+       "rate": 5.1
       },
       {
        "id": "wraith",
-       "rate": 4.6
+       "rate": 4.5
+      },
+      {
+       "id": "vantage",
+       "rate": 4.0
       }
      ],
      "sources": [
@@ -412,20 +412,20 @@
      "id": "gold",
      "label": "ゴールド",
      "scope": "ゴールド帯の集計",
-     "updated": "2026-12-16",
+     "updated": "2026-12-23",
      "comps": [],
      "picks": [
       {
        "id": "pathfinder",
-       "rate": 11.5
+       "rate": 11.3
       },
       {
        "id": "octane",
-       "rate": 8.3
+       "rate": 8.4
       },
       {
        "id": "mad-maggie",
-       "rate": 6.5
+       "rate": 6.9
       },
       {
        "id": "lifeline",
@@ -433,19 +433,19 @@
       },
       {
        "id": "wraith",
-       "rate": 5.2
+       "rate": 5.4
       },
       {
        "id": "bangalore",
-       "rate": 5.2
+       "rate": 5.0
+      },
+      {
+       "id": "loba",
+       "rate": 4.8
       },
       {
        "id": "fuse",
-       "rate": 4.7
-      },
-      {
-       "id": "revenant",
-       "rate": 4.5
+       "rate": 4.6
       }
      ],
      "sources": [
@@ -462,11 +462,11 @@
      "url": "https://www.twoaveragegamers.com/apex-legends-legend-tier-list-season-30/"
     },
     {
-     "name": "LFCarry（2026-12-15）",
+     "name": "LFCarry（2026-12-22）",
      "url": "https://lfcarry.com/guides/apex-legends-tier-list"
     },
     {
-     "name": "ApexRanked プレデター帯ピック率（2026-12-15）",
+     "name": "ApexRanked プレデター帯ピック率（2026-12-22）",
      "url": "https://apexranked.com/meta"
     }
    ]
@@ -477,8 +477,8 @@
    "split": 2,
    "seasonEnd": null,
    "latestPatchId": "2026-12-16-split2-fixes",
-   "lastChecked": "2026-12-17T08:53:01+09:00",
-   "checkedBy": "毎朝の見回り",
+   "lastChecked": "2026-12-23T09:51:26+09:00",
+   "checkedBy": "定期チェック",
    "id": "state"
   }
  },
@@ -3542,18 +3542,6 @@
    "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/cipher-patch-notes"
   },
   {
-   "id": "s31-ranked-ladder4",
-   "kind": "season",
-   "title": "ランク ラダー4（シーズン31）",
-   "start": "2026-12-01",
-   "end": "2026-12-06",
-   "time": "未発表",
-   "place": "ランクマッチ",
-   "note": "シーズン31のパッチノートで、ラダー4は12月1日〜12月6日と案内された。開始時刻は未発表。",
-   "status": "一部未発表",
-   "url": "https://www.ea.com/ja/games/apex-legends/apex-legends/news/cipher-patch-notes"
-  },
-  {
    "id": "s31-ranked-ladder5",
    "kind": "season",
    "title": "ランク ラダー5（シーズン31）",
@@ -3624,6 +3612,18 @@
    "note": "スプリット2とバトルパスは12月15日に開始済みだが、ミッドシーズンアップデートは年末休暇のため1月5日に分けて実施。パッチノートは1月4日に公開予定。",
    "status": "一部未発表",
    "url": "https://store.steampowered.com/news/app/1172470/view/675140507765047307"
+  },
+  {
+   "id": "end-of-year-sale-2026",
+   "kind": "ingame",
+   "title": "年末セール（End of Year Sale）",
+   "start": "2026-12-22",
+   "end": "2027-01-05",
+   "time": "未発表",
+   "place": "ゲーム内ストア",
+   "note": "Apexパック（一部地域を除く）やバンドルの期間限定割引。ローバ、コンジット、バリスティックなどのレジェンダリースキンを含むバンドルが対象。",
+   "status": "一部未発表",
+   "url": "https://store.steampowered.com/news/app/1172470/view/448834719639930894"
   }
  ],
  "attachments": [
